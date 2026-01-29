@@ -1,0 +1,7 @@
+[
+{"id":1,"title":"JavaScript Guide","category":"Programming","link":"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide","description":"Comprehensive JS guide"},
+{"id":2,"title":"HTML Reference","category":"Web","link":"https://developer.mozilla.org/en-US/docs/Web/HTML","description":"HTML Reference Docs"},
+{"id":3,"title":"CSS Tricks","category":"Web","link":"https://css-tricks.com/","description":"CSS tips and tricks"},
+{"id":4,"title":"React Docs","category":"Programming","link":"https://reactjs.org/docs/getting-started.html","description":"React official documentation"},
+{"id":5,"title":"MDN Web Docs","category":"Web","link":"https://developer.mozilla.org/","description":"MDN for HTML, CSS, JS"}
+]
